@@ -1,0 +1,394 @@
+{
+  "meta": {
+    "siteName": "A Beautiful Day Spa",
+    "titleTemplate": "%s · A Beautiful Day Spa（帕萨迪纳）",
+    "homeTitle": "A Beautiful Day Spa — 加州帕萨迪纳按摩与针灸",
+    "homeDescription": "2008 年起家族经营。完整 60 分钟按摩 $55 起，另有推拿、指压、足部反射疗法、双人按摩与针灸，位于帕萨迪纳 E Colorado Blvd。"
+  },
+  "a11y": {
+    "skipToContent": "跳至主要内容",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "mainNav": "主导航",
+    "mobileNav": "网站菜单",
+    "footerNav": "页脚导航",
+    "languageSelector": "语言",
+    "currentLanguage": "当前语言",
+    "pauseMotion": "暂停动画",
+    "playMotion": "播放动画",
+    "motionPaused": "动画已暂停",
+    "breadcrumb": "面包屑导航",
+    "opensInNewTab": "（在新标签页中打开）",
+    "home": "A Beautiful Day Spa — 首页",
+    "mobileActions": "快捷操作"
+  },
+  "nav": {
+    "treatments": "疗程项目",
+    "acupuncture": "针灸",
+    "story": "我们的故事",
+    "gifts": "礼券",
+    "visit": "到店指南",
+    "book": "预约",
+    "home": "首页",
+    "massageTherapy": "按摩疗程",
+    "practitioners": "医师团队",
+    "faq": "到店须知与常见问题",
+    "contact": "联系与交通",
+    "careers": "招聘",
+    "privacy": "隐私政策",
+    "terms": "条款与预约政策",
+    "bookPage": "预约服务",
+    "allTreatments": "全部疗程"
+  },
+  "cta": {
+    "bookYourMoment": "预约您的时光",
+    "exploreTreatments": "浏览疗程",
+    "bookNow": "立即预约",
+    "bookOnline": "在线预约",
+    "callToBook": "致电预约",
+    "callOrText": "致电或短信预约",
+    "call": "致电",
+    "callNumber": "致电 {phone}",
+    "text": "发送短信",
+    "directions": "导航",
+    "getDirections": "获取路线",
+    "appleMaps": "Apple 地图",
+    "googleMaps": "Google 地图",
+    "buyGift": "购买礼券",
+    "viewTreatment": "了解{name}",
+    "seeFullMenu": "查看完整疗程价目",
+    "meetPractitioners": "认识我们的医师",
+    "readOurStory": "阅读我们的故事",
+    "askAvailability": "致电询问空档",
+    "visitPage": "规划您的到访",
+    "faq": "查看到店须知与常见问题"
+  },
+  "booking": {
+    "externalNote": "将在新标签页中打开我们的安全预约网站 Booker by Mindbody。",
+    "englishOnly": "在线预约网站目前仅提供英文界面。您也可以随时致电或发短信给我们预约。",
+    "therapistRandom": "在线预约将安排有空的按摩师。如需指定按摩师，请发短信给我们，或在预约备注中注明。",
+    "noConfirmation": "预约以预约系统发送的电子邮件确认为准——本网站不显示实时空档，也不直接确认预约。",
+    "modeOnline": "在线预约",
+    "modeCall": "致电预约",
+    "modeCallOrText": "致电或短信预约",
+    "modeAvailability": "视空档提供，不接受提前预约",
+    "offline": "您目前处于离线状态。预约需要网络连接——请致电 {phone}，或恢复联网后再试。",
+    "dontEmail": "请勿通过电子邮件预约或取消——请使用在线预约或致电。"
+  },
+  "trust": {
+    "family": "2008 年起家族经营",
+    "certified": "按摩师均持 CAMTC 认证",
+    "fullHour": "足足 60 分钟，绝非 50"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "按摩与针灸 · 帕萨迪纳",
+      "titleA": "美好的一天，",
+      "titleB": "从善待自己开始。",
+      "lede": "给自己一点时间。在帕萨迪纳市中心，体验为您量身调整的按摩与针灸。"
+    },
+    "intro": {
+      "eyebrow": "寻得片刻宁静",
+      "title": "把喧嚣留在门外。",
+      "p1": "门外是车水马龙的 Colorado Boulevard；门内灯光柔和、床单洁净。整整一小时里，没有人需要您做任何事。",
+      "p2": "我们是一间家族经营的小店，从 2008 年起始终坚持简单：技术扎实的按摩师、实在的价格，以及真正属于您的时间。告诉我们哪里不舒服、喜欢什么力道，其余的交给我们。",
+      "note": "每位按摩师均由店主施建民（George Shi）针灸师亲自甄选并培训。"
+    },
+    "discovery": {
+      "eyebrow": "疗程项目",
+      "title": "今天，您需要什么？",
+      "lede": "选择一种感受，而不是一个项目。每一次按摩都可在登记时调整：力道、重点部位与加选项目。",
+      "from": "起",
+      "cashShort": "现金",
+      "categories": {
+        "relaxation": { "label": "休憩与修复", "description": "从容不迫的全身按摩，给需要停下来的您。" },
+        "therapeutic": { "label": "针对性舒缓", "description": "更深、更集中的处理，或孕期温和而有支撑的照护。" },
+        "traditional": { "label": "传统手法", "description": "日式指压与中式推拿，以手掌与拇指施作。" },
+        "acupuncture": { "label": "针灸", "description": "由执照针灸师提供的一对一疗程。" },
+        "couples": { "label": "双人时光", "description": "在双人房中并排享受，各有专属按摩师。" }
+      }
+    },
+    "menu": {
+      "eyebrow": "价格透明",
+      "title": "疗程价目",
+      "lede": "简单明了的公开价格。前一个为现金价，刷卡及其他付款方式适用后一个价格。",
+      "sixty": "六十分钟",
+      "thirty": "三十分钟",
+      "thirtyNote": "视按摩师空档提供，不接受预约。",
+      "acupunctureTitle": "针灸",
+      "enhancementsTitle": "加选项目",
+      "longer": "如需 90 分钟或 2 小时的长疗程，视空档安排，预约时请咨询。",
+      "verifyNote": "价格以本店公布为准，最终价格于预约时确认。"
+    },
+    "couples": {
+      "eyebrow": "双人按摩",
+      "title": "一点时光，与你共享。",
+      "body": "柔和灯光下的私密房间里，两张按摩床并排摆放。两位各有专属按摩师，各自选择力道——然后一起轻松离开。",
+      "caption": "我们的双人房，现况实拍。",
+      "availability": "需两位按摩师同时有空，因此时段可能有限。如在线上找不到合适时间，欢迎来电或发短信。"
+    },
+    "acupuncture": {
+      "eyebrow": "针灸",
+      "title": "植根于中医的照护。",
+      "body": "我们的针灸师从倾听开始：您的脉象、症状、作息与睡眠。在此基础上，为您一人量身安排每一次治疗。",
+      "price": "每次 $80 · 约 45–60 分钟 · 含评估",
+      "newClients": "新客户：请致电或发短信至 {phone} 预约首次就诊。",
+      "disclaimer": "针灸不能替代医疗诊治，效果因人而异；请继续遵循您的医生建议。"
+    },
+    "story": {
+      "eyebrow": "我们的故事",
+      "title": "始于 2008 年的家族小店。",
+      "chapter1Year": "早年",
+      "chapter1": "施建民二十出头便与中医结缘，1990 年就读于北京大学。",
+      "chapter2Year": "在美国",
+      "chapter2": "他取得人体生理学硕士学位，并以优异成绩完成针灸专业训练。",
+      "chapter3Year": "2008",
+      "chapter3": "施建民与家人在 East Colorado Boulevard 开设 A Beautiful Day Spa，初衷只有一个：让每个人都负担得起优质的按摩。",
+      "chapter4Year": "如今",
+      "chapter4": "从业三十余年，他仍亲自培训每一位按摩师。装潢朴素，时间足量——这正是我们的用心。",
+      "quote": "我们的使命很简单：为您服务。"
+    },
+    "gift": {
+      "eyebrow": "礼券",
+      "title": "送一份美好的一天。",
+      "body": "选择设计、写下祝福，通过电子邮件发送或在家打印。礼券通过我们的预约服务商安全购买。",
+      "certTitle": "礼券",
+      "certFor": "赠予",
+      "certFrom": "敬赠",
+      "certNote": "一整小时的宁静，任您择日享用。",
+      "certSample": "设计示例"
+    },
+    "visit": {
+      "eyebrow": "到店指南",
+      "title": "就在 East Colorado Boulevard。",
+      "hoursTitle": "营业时间",
+      "everyDay": "每天",
+      "closuresTitle": "节假日休息",
+      "closedOn": "{holiday}休息",
+      "parkingTitle": "停车",
+      "parkingShort": "店后有两个专属车位，另可停 45 N Catalina Ave 的 Academy Center 停车场——我们报销最多 $3。",
+      "contactTitle": "来电或短信"
+    },
+    "final": {
+      "title": "让今天，成为美好的一天。",
+      "body": "每天营业。一分钟即可在线预约，或致电由我们为您安排时间。"
+    }
+  },
+  "price": {
+    "cash": "现金",
+    "other": "刷卡及其他",
+    "minutes": "{count} 分钟",
+    "minutesRange": "{min}–{max} 分钟",
+    "flat": "每次",
+    "durationLabel": "时长",
+    "enhancementIncludes": "包含",
+    "add": "加选"
+  },
+  "treatment": {
+    "breadcrumbRoot": "按摩疗程",
+    "whatToExpect": "疗程流程",
+    "goodToKnow": "注意事项",
+    "pricing": "价格",
+    "howToBook": "如何预约",
+    "related": "您可能也喜欢",
+    "categoryLabel": "类别"
+  },
+  "massagePage": {
+    "eyebrow": "按摩疗程",
+    "title": "量身定制的按摩。",
+    "lede": "这里的每一次按摩都是足足 60 分钟，并可在登记时调整：您喜欢的力道、需要加强的部位、想要的加选项目。",
+    "metaTitle": "帕萨迪纳按摩 — 瑞典式、深层组织、指压等",
+    "metaDescription": "帕萨迪纳实惠、可定制的按摩：招牌、瑞典式、深层组织、指压、推拿、足部反射疗法、孕期与双人按摩。完整一小时，现金 $55 起。",
+    "customizeTitle": "按您的需要调整",
+    "customize1": "选择力道：轻度、中度或强力 / 深层组织（+$10）。",
+    "customize2": "告诉按摩师需要多花时间的部位。",
+    "customize3": "加选项目：热石、CBD 或芳香精油。",
+    "privacyTitle": "私密空间",
+    "privacy": "按摩在独立房间，或以帘幕完全隔开的私密空间进行。"
+  },
+  "acupuncturePage": {
+    "metaTitle": "帕萨迪纳针灸 — 施建民 L.Ac. 与 Benjamin Leventer DAIM, L.Ac.",
+    "metaDescription": "帕萨迪纳执照针灸师施建民与 Benjamin Leventer 提供一对一针灸，每次 $80，约 45–60 分钟，含评估，可提供收费明细。",
+    "eyebrow": "针灸与传统中医",
+    "title": "先倾听，再调理。",
+    "lede": "每一次治疗都围绕您而设计——您的身体、病史与日常——由毕生投入中医的针灸师为您主理。",
+    "practitionersTitle": "您的针灸师",
+    "herbsTitle": "个人化草本",
+    "herbs": "在有帮助时，施医师可根据您的症状配制个人化草本方案。是否采用完全由您决定，未经您同意不会配制。",
+    "insuranceTitle": "保险与收费明细",
+    "cancelTitle": "取消预约",
+    "cancel": "针灸预约如需取消或改期，请至少提前 24 小时告知。",
+    "responsible": "温馨提示：针灸是对医疗的补充，绝不能取代医生的诊治。效果因人而异，我们从不承诺治愈。"
+  },
+  "practitionersPage": {
+    "metaTitle": "医师团队 — 施建民 L.Ac. 与 Benjamin Leventer DAIM, L.Ac.",
+    "metaDescription": "认识 A Beautiful Day Spa（帕萨迪纳）的执照针灸师：店主施建民（George Shi）L.Ac. 与 Benjamin Leventer DAIM, L.Ac.。",
+    "eyebrow": "医师团队",
+    "title": "这一小时背后的人。",
+    "lede": "家族小店的好坏，取决于其中的每一双手。以下是带领本店诊疗、并亲自培训每位按摩师的针灸师。",
+    "education": "学历",
+    "languages": "语言",
+    "portraitPending": "照片即将上线",
+    "therapistsTitle": "我们的按摩师",
+    "therapists": "本店所有按摩师均持有加州按摩治疗委员会（CAMTC）认证，并由施建民亲自甄选与培训。"
+  },
+  "giftPage": {
+    "metaTitle": "礼券 — 帕萨迪纳按摩与针灸",
+    "metaDescription": "通过电子邮件发送或在家打印 A Beautiful Day Spa 礼券。选择设计、写下祝福，送出一整小时的宁静。",
+    "eyebrow": "礼券",
+    "title": "送一份从容的时光。",
+    "lede": "选择设计、写下祝福并选定金额。可在您指定的日期通过电子邮件发送，或在家打印。",
+    "stepsTitle": "购买流程",
+    "step1": "打开我们的安全礼券页面。",
+    "step2": "选择设计、金额并写下祝福。",
+    "step3": "立即或在指定日期通过电子邮件发送，或在家打印。",
+    "providerNote": "付款由 Booker by Mindbody 处理，我们不会看到或保存您的银行卡信息。",
+    "questions": "对礼券有疑问？请致电或发短信至 {phone}。"
+  },
+  "faqPage": {
+    "metaTitle": "到店须知与常见问题 — A Beautiful Day Spa",
+    "metaDescription": "穿着、小费、内衣、指定按摩师、取消政策、停车与针灸相关问题，一次解答。",
+    "eyebrow": "到店须知与常见问题",
+    "title": "好问题，简单答。",
+    "lede": "首次到访前您可能想知道的一切，以及老顾客常问的几件事。",
+    "groups": {
+      "general": "关于我们",
+      "massage": "关于按摩",
+      "booking": "关于预约",
+      "acupuncture": "关于针灸",
+      "visit": "到店"
+    },
+    "policyTitle": "取消政策"
+  },
+  "contactPage": {
+    "metaTitle": "联系与交通 — 965 E Colorado Blvd, Pasadena",
+    "metaDescription": "A Beautiful Day Spa 位于 965 E Colorado Blvd, Pasadena, CA 91106。每天营业，提供免费停车选择，来电或短信 (626) 578-9999。",
+    "eyebrow": "联系与交通",
+    "title": "来找我们。",
+    "lede": "我们位于 East Colorado Boulevard，靠近 Lake Avenue，介于 Mentor 与 Catalina 之间。",
+    "parkingTitle": "停车",
+    "parkingIntro": "顾客停车免费，有两种选择。高峰时段专属车位可能停满，请提前规划。",
+    "parkingOption1": "选择一 · Academy Center 停车场",
+    "parkingOption1Body": "45 N Catalina Ave。如有收费员，请以现金支付 $3 并把收据交给我们——我们报销最多 $3。",
+    "parkingOption2": "选择二 · 店后专属车位",
+    "parkingOption2Body": "店后有两个车位，可从 Mentor Ave 或 Catalina Ave 进入 Market Alley。请认准黄色“Reserved for A Beautiful Day Spa”标牌——即最靠近后门的第一和第三个车位，紧邻邮局停车区。",
+    "parkingStreet": "Mentor、Colorado 与 Catalina 沿街也有免费路边停车位。",
+    "parkingMapAlt": "停车地图：本店位于 Colorado Blvd，介于 Mentor Ave 与 Catalina Ave 之间。店后经 Market Alley 有两个免费专属车位；Academy Center 停车场位于 45 N Catalina Ave。",
+    "mapTitle": "地图",
+    "mapLoad": "显示互动地图",
+    "mapNotice": "加载地图将连接至 Google 地图。",
+    "mapFrameTitle": "显示 A Beautiful Day Spa（帕萨迪纳 965 E Colorado Blvd）位置的 Google 地图",
+    "formTitle": "给我们留言",
+    "formIntro": "关于礼券、服务或其他任何问题，欢迎留言，我们将通过电子邮件回复。",
+    "formMedical": "请勿在此表单中填写医疗信息或病史。"
+  },
+  "bookPage": {
+    "metaTitle": "预约服务 — 帕萨迪纳按摩与针灸",
+    "metaDescription": "在线预约 A Beautiful Day Spa 按摩，或致电 (626) 578-9999 预约指压、推拿及针灸首诊。了解各疗程的预约方式。",
+    "eyebrow": "预约服务",
+    "title": "选择您的时间。",
+    "lede": "大多数按摩一分钟即可在线预约。部分疗程需通过电话安排，以便为您匹配合适的医师。",
+    "onlineTitle": "在线预约",
+    "onlineBody": "招牌、瑞典式、足部反射疗法、孕期与双人按摩——在我们的安全预约网站选择时间即可。",
+    "phoneTitle": "致电或短信",
+    "phoneBody": "指压、推拿、针灸新客户、长疗程及指定按摩师。",
+    "walkInTitle": "三十分钟疗程",
+    "walkInBody": "视按摩师空档提供，不接受提前预约。欢迎致电询问当前空档。",
+    "tableTitle": "各疗程预约方式",
+    "beforeTitle": "到店前须知",
+    "hoursNote": "每天营业，{open} – {close}。"
+  },
+  "careersPage": {
+    "metaTitle": "招聘 — 加入帕萨迪纳 A Beautiful Day Spa",
+    "metaDescription": "诚聘全职中英双语前台接待。带薪午餐，提供培训。A Beautiful Day Spa，帕萨迪纳。",
+    "eyebrow": "招聘",
+    "title": "加入一个用心的家庭。",
+    "lede": "我们是 East Colorado Boulevard 上的一支小团队，稳步成长，优先内部晋升。",
+    "offerTitle": "我们提供",
+    "lookingTitle": "我们希望您",
+    "dutiesTitle": "工作内容",
+    "applyTitle": "如何申请",
+    "apply": "请将简历发送至 {email}，邮件主题请写“{subject}”。",
+    "closed": "目前暂无空缺职位，敬请关注。"
+  },
+  "legal": {
+    "reviewNote": "本页说明本网站的运作方式，上线前应由商家的法律顾问审阅。",
+    "updated": "最后更新：{date}"
+  },
+  "privacyPage": {
+    "metaTitle": "隐私政策",
+    "metaDescription": "A Beautiful Day Spa 网站如何处理您的信息：留言表单、通过 Booker by Mindbody 预约、地图与统计分析。",
+    "title": "隐私政策"
+  },
+  "termsPage": {
+    "metaTitle": "条款与预约政策",
+    "metaDescription": "A Beautiful Day Spa（帕萨迪纳）的预约、取消、未到场、礼券及网站使用条款。",
+    "title": "条款与预约政策"
+  },
+  "form": {
+    "name": "您的姓名",
+    "email": "电子邮箱",
+    "phone": "电话（选填）",
+    "topic": "留言主题",
+    "topics": {
+      "general": "一般咨询",
+      "gift-certificates": "礼券",
+      "feedback": "意见反馈",
+      "careers": "招聘"
+    },
+    "message": "留言内容",
+    "messageHint": "最多 1,200 个字符。",
+    "honeypot": "请勿填写此栏",
+    "submit": "发送留言",
+    "sending": "发送中…",
+    "required": "必填",
+    "success": "谢谢！您的留言已发送，我们会通过电子邮件回复。",
+    "errorGeneric": "抱歉，留言发送失败。请重试，或致电 {phone}。",
+    "errorUnavailable": "在线留言暂时无法使用，请致电或发短信至 {phone}。",
+    "errorRateLimited": "您在短时间内发送了多条留言，请稍候几分钟，或致电 {phone}。",
+    "errorOffline": "您似乎处于离线状态，请恢复联网后重试。",
+    "errorSummary": "请修改标出的栏位。",
+    "errors": {
+      "nameRequired": "请填写您的姓名。",
+      "nameTooLong": "姓名过长，请缩短。",
+      "emailInvalid": "请填写有效的电子邮箱。",
+      "phoneInvalid": "请填写有效的电话号码。",
+      "topicRequired": "请选择留言主题。",
+      "messageTooShort": "请再多写一些（至少 10 个字符）。",
+      "messageTooLong": "留言请勿超过 1,200 个字符。",
+      "spam": "请勿填写此栏。"
+    }
+  },
+  "footer": {
+    "tagline": "帕萨迪纳市中心的按摩与针灸，2008 年起家族经营。",
+    "visit": "地址",
+    "hours": "营业时间",
+    "explore": "浏览",
+    "follow": "关注我们",
+    "facebook": "Facebook",
+    "rights": "© {year} A Beautiful Day Spa。保留所有权利。",
+    "motto": "放下压力，享受美好的一天。"
+  },
+  "offline": {
+    "metaTitle": "您已离线",
+    "title": "庭院暂时安静下来。",
+    "body": "您目前处于离线状态。最近浏览过的页面可能仍可查看。预约服务需要网络连接。",
+    "call": "您随时可以致电 {phone}。",
+    "retry": "重试"
+  },
+  "pwa": {
+    "installTitle": "随时找到我们",
+    "installBody": "将 A Beautiful Day Spa 添加到主屏幕，快速预约与导航。",
+    "install": "安装",
+    "dismiss": "暂不",
+    "updateAvailable": "网站有新版本可用。",
+    "reload": "刷新"
+  },
+  "notFound": {
+    "metaTitle": "页面未找到",
+    "title": "此路通往别处。",
+    "body": "您要找的页面已移动或不存在。以下几条路可以带您回到庭院。",
+    "home": "返回首页"
+  },
+  "loading": "加载中…"
+}

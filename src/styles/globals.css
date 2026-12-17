@@ -1,0 +1,493 @@
+@import 'tailwindcss';
+
+/* ───────────────────────────────────────────────────────────────────────────────
+   Sakura Sanctuary — design tokens
+   Decorative palette + semantic tokens. Contrast pairs are asserted in
+   tests/unit/contrast.test.ts; never use sakura/sage/stone for body text.
+   ─────────────────────────────────────────────────────────────────────────────── */
+@theme {
+  /* Palette */
+  --color-sakura: #dca5af;
+  --color-blossom: #f4dee2;
+  --color-blossom-50: #faf0f2;
+  --color-washi: #f8f5ee;
+  --color-washi-deep: #f1ebdf;
+  --color-paper: #fdfbf7;
+  --color-sage: #7d907c;
+  --color-sage-ink: #5a6b59;
+  --color-sage-mist: #e6eae1;
+  --color-cedar: #59463c;
+  --color-cedar-soft: #8a7b70;
+  --color-sumi: #252d29;
+  --color-sumi-soft: #3b443f;
+  --color-rose: #8e4b5d;
+  --color-rose-deep: #733a4a;
+  --color-rose-mist: #f3e4e7;
+  --color-stone: #c9c5b9;
+  --color-stone-light: #e4e0d6;
+
+  /* Semantic */
+  --color-bg: var(--color-washi);
+  --color-surface: var(--color-paper);
+  --color-text: var(--color-sumi);
+  --color-text-muted: #4f5753;
+  --color-heading: var(--color-sumi);
+  --color-accent: var(--color-rose);
+  --color-action: var(--color-rose);
+  --color-action-hover: var(--color-rose-deep);
+  --color-on-action: #ffffff;
+  --color-border: var(--color-stone-light);
+  --color-border-strong: var(--color-cedar-soft);
+  --color-focus: #2f5f8a;
+  --color-error: #a1302f;
+  --color-error-bg: #fbeceb;
+  --color-success: #3d6b43;
+  --color-success-bg: #ebf3ea;
+
+  /* Typography */
+  --font-display: var(--font-cormorant), 'Cormorant Garamond', 'Noto Serif SC', Georgia, serif;
+  --font-sans: var(--font-manrope), 'Manrope', 'Noto Sans SC', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif-sc: var(--font-noto-serif-sc), 'Noto Serif SC', 'Songti SC', serif;
+  --font-sans-sc: var(--font-noto-sans-sc), 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+
+  --text-eyebrow: 0.75rem;
+  --text-display: clamp(2.75rem, 1.6rem + 5.2vw, 6.25rem);
+  --text-h1: clamp(2.4rem, 1.6rem + 3.4vw, 4.5rem);
+  --text-h2: clamp(2rem, 1.45rem + 2.3vw, 3.5rem);
+  --text-h3: clamp(1.45rem, 1.2rem + 1vw, 2rem);
+  --text-lede: clamp(1.075rem, 1rem + 0.35vw, 1.3rem);
+
+  --ease-garden: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-breath: cubic-bezier(0.45, 0, 0.2, 1);
+
+  --breakpoint-xs: 23rem;
+}
+
+/* ─── Base ─────────────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    scroll-padding-top: 6rem;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  html[data-motion='paused'] {
+    scroll-behavior: auto;
+  }
+
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Simplified Chinese: dedicated CJK families and slightly looser rhythm. */
+  html[lang='zh-CN'] body {
+    font-family: var(--font-sans-sc);
+    line-height: 1.85;
+    letter-spacing: 0.01em;
+  }
+  html[lang='zh-CN'] .font-display {
+    font-family: var(--font-serif-sc);
+    letter-spacing: 0.04em;
+    font-weight: 500;
+    /* Keep CJK words together; break anywhere only if a line would otherwise overflow. */
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  /* CJK type has no true italics — synthesized obliques look broken, so use upright forms. */
+  html[lang='zh-CN'] .italic {
+    font-style: normal !important;
+  }
+  html[lang='zh-CN'] {
+    --text-display: clamp(2.3rem, 1.4rem + 4.4vw, 5.4rem);
+    --text-h1: clamp(2.1rem, 1.4rem + 3vw, 4rem);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    color: var(--color-heading);
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--color-blossom);
+    color: var(--color-sumi);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+}
+
+/* ─── Components & utilities ───────────────────────────────────────────────── */
+@layer components {
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    line-height: 1.04;
+  }
+
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: var(--text-eyebrow);
+    font-weight: 600;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--color-cedar);
+  }
+  html[lang='zh-CN'] .eyebrow {
+    letter-spacing: 0.3em;
+    font-family: var(--font-sans-sc);
+  }
+
+  .lede {
+    font-size: var(--text-lede);
+    line-height: 1.65;
+    color: var(--color-text-muted);
+  }
+
+  /* Containers with editorial margins */
+  .shell {
+    width: 100%;
+    max-width: 88rem;
+    margin-inline: auto;
+    padding-inline: clamp(1.25rem, 0.6rem + 3vw, 3.5rem);
+  }
+  .measure {
+    max-width: 38rem;
+  }
+
+  /* Washi paper surface: warm ivory with fibrous grain from a tiny tiled texture. */
+  .washi {
+    background-color: var(--color-washi);
+    background-image: url('/art/washi.webp');
+    background-size: 256px 256px;
+  }
+  .washi-deep {
+    background-color: var(--color-washi-deep);
+    background-image: url('/art/washi.webp');
+    background-size: 256px 256px;
+  }
+
+  /* Thin architectural rules (shoji lattice language) */
+  .rule {
+    height: 1px;
+    background: var(--color-stone);
+    border: 0;
+  }
+  .frame {
+    border: 1px solid var(--color-stone);
+  }
+  .frame-inset {
+    position: relative;
+  }
+  .frame-inset::after {
+    content: '';
+    position: absolute;
+    inset: 0.75rem;
+    border: 1px solid rgb(255 255 255 / 0.55);
+    pointer-events: none;
+  }
+
+  /* Text link with a delicate drawn underline */
+  .ink-link {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 100% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    padding-bottom: 0.1em;
+    transition: background-size 0.5s var(--ease-garden);
+  }
+  .ink-link:hover {
+    background-size: 0% 1px;
+    background-position: 100% 100%;
+  }
+  .draw-link {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 0 100%;
+    background-repeat: no-repeat;
+    padding-bottom: 0.1em;
+    transition: background-size 0.5s var(--ease-garden);
+  }
+  .draw-link:hover,
+  .draw-link:focus-visible {
+    background-size: 100% 1px;
+  }
+
+  /* Organic image masks */
+  .mask-pebble {
+    border-radius: 58% 42% 46% 54% / 46% 52% 48% 54%;
+  }
+  .mask-arch {
+    border-radius: 999px 999px 0.25rem 0.25rem;
+  }
+  .mask-leaf {
+    border-radius: 0.25rem 50% 0.25rem 50%;
+  }
+
+  /* Image that softly scales on hover of its group */
+  .zoom-soft {
+    transition: transform 1.4s var(--ease-garden);
+  }
+  .group:hover .zoom-soft,
+  .group:focus-within .zoom-soft {
+    transform: scale(1.045);
+  }
+
+  /* Vertical writing accent (decorative only; aria-hidden) */
+  .vertical-note {
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    letter-spacing: 0.35em;
+  }
+
+  /* Menu leader dots for the price list */
+  .leader {
+    flex: 1 1 auto;
+    border-bottom: 1px dotted var(--color-cedar-soft);
+    transform: translateY(-0.35em);
+    min-width: 1.5rem;
+    margin-inline: 0.75rem;
+  }
+
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* ─── Motion ───────────────────────────────────────────────────────────────── */
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-0.35deg) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(0.45deg) translate3d(-2px, 1px, 0);
+  }
+}
+@keyframes sway-front {
+  0%,
+  100% {
+    transform: rotate(0.4deg) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(-0.7deg) translate3d(6px, -3px, 0);
+  }
+}
+@keyframes daylight {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.9;
+  }
+}
+@keyframes ripple {
+  0% {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+@keyframes bloom-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes petal-breathe {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.anim-sway {
+  transform-origin: 85% 100%;
+  animation: sway 14s var(--ease-breath) infinite;
+  will-change: transform;
+}
+.anim-sway-front {
+  transform-origin: 90% 100%;
+  animation: sway-front 11s var(--ease-breath) infinite;
+  will-change: transform;
+}
+.anim-daylight {
+  animation: daylight 40s ease-in-out infinite;
+}
+.anim-ripple {
+  animation: ripple 9s var(--ease-garden) infinite;
+}
+
+/* Animations stop entirely for reduced-motion users, when paused by the visitor,
+   or when the hero is offscreen (data-offscreen is set by an IntersectionObserver). */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .anim-sway,
+  .anim-sway-front,
+  .anim-daylight,
+  .anim-ripple {
+    animation: none !important;
+  }
+}
+html[data-motion='paused'] .anim-sway,
+html[data-motion='paused'] .anim-sway-front,
+html[data-motion='paused'] .anim-daylight,
+html[data-motion='paused'] .anim-ripple,
+[data-offscreen='true'] .anim-sway,
+[data-offscreen='true'] .anim-sway-front,
+[data-offscreen='true'] .anim-daylight,
+[data-offscreen='true'] .anim-ripple {
+  animation-play-state: paused;
+}
+
+/* Print: keep content, drop decoration */
+@media print {
+  [data-decorative],
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+}
+
+/* ─── Scroll-driven reveals & parallax (progressive enhancement, zero JS) ──────
+   Content is always visible by default. Browsers that support scroll-driven
+   animations get a gentle rise-in; everyone else sees static content. */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 28px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes reveal-mask {
+  from {
+    clip-path: inset(12% 8% 12% 8% round 2px);
+    opacity: 0.4;
+  }
+  to {
+    clip-path: inset(0 0 0 0 round 2px);
+    opacity: 1;
+  }
+}
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes parallax-slow {
+  to {
+    transform: translate3d(0, 6%, 0);
+  }
+}
+@keyframes parallax-fast {
+  to {
+    transform: translate3d(0, 14%, 0) scale(1.03);
+  }
+}
+@keyframes fade-out-scroll {
+  to {
+    opacity: 0;
+  }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    html:not([data-motion='paused']) .reveal {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 5% entry 45%;
+    }
+    html:not([data-motion='paused']) .reveal-delay {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 15% entry 60%;
+    }
+    html:not([data-motion='paused']) .reveal-mask {
+      animation: reveal-mask linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 35%;
+    }
+    html:not([data-motion='paused']) .draw-on-view path {
+      stroke-dasharray: 1;
+      animation: draw-line linear both;
+      animation-timeline: view();
+      animation-range: entry 10% cover 40%;
+    }
+    html:not([data-motion='paused']) .parallax-slow {
+      animation: parallax-slow linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 100vh;
+    }
+    html:not([data-motion='paused']) .parallax-fast {
+      animation: parallax-fast linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 100vh;
+    }
+  }
+}
+
+/* Loading indicator: five petals breathing in sequence (used for real loading states only). */
+.bloom-loader span {
+  animation: petal-breathe 1.6s var(--ease-breath) infinite;
+}
+.bloom-loader span:nth-child(2) {
+  animation-delay: 0.16s;
+}
+.bloom-loader span:nth-child(3) {
+  animation-delay: 0.32s;
+}
+.bloom-loader span:nth-child(4) {
+  animation-delay: 0.48s;
+}
+.bloom-loader span:nth-child(5) {
+  animation-delay: 0.64s;
+}

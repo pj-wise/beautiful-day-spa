@@ -1,0 +1,409 @@
+{
+  "meta": {
+    "siteName": "A Beautiful Day Spa",
+    "titleTemplate": "%s · A Beautiful Day Spa, Pasadena",
+    "homeTitle": "A Beautiful Day Spa — Masajes y acupuntura en Pasadena, CA",
+    "homeDescription": "Negocio familiar desde 2008. Masajes de 60 minutos completos desde $55, Tui Na, Shiatsu, reflexología podal, masaje en pareja y acupuntura en E Colorado Blvd, Pasadena."
+  },
+  "a11y": {
+    "skipToContent": "Saltar al contenido principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "mainNav": "Principal",
+    "mobileNav": "Menú del sitio",
+    "footerNav": "Pie de página",
+    "languageSelector": "Idioma",
+    "currentLanguage": "Idioma actual",
+    "pauseMotion": "Pausar animación",
+    "playMotion": "Reanudar animación",
+    "motionPaused": "Animación en pausa",
+    "breadcrumb": "Ruta de navegación",
+    "opensInNewTab": "(se abre en una pestaña nueva)",
+    "home": "A Beautiful Day Spa — inicio",
+    "mobileActions": "Acciones rápidas"
+  },
+  "nav": {
+    "treatments": "Tratamientos",
+    "acupuncture": "Acupuntura",
+    "story": "Nuestra historia",
+    "gifts": "Certificados de regalo",
+    "visit": "Visítenos",
+    "book": "Reservar cita",
+    "home": "Inicio",
+    "massageTherapy": "Masajes",
+    "practitioners": "Nuestros profesionales",
+    "faq": "Etiqueta y preguntas frecuentes",
+    "contact": "Contacto y cómo llegar",
+    "careers": "Empleo",
+    "privacy": "Política de privacidad",
+    "terms": "Términos y políticas de reserva",
+    "bookPage": "Reservar una cita",
+    "allTreatments": "Todos los tratamientos"
+  },
+  "cta": {
+    "bookYourMoment": "Reserve su momento",
+    "exploreTreatments": "Ver tratamientos",
+    "bookNow": "Reservar",
+    "bookOnline": "Reservar en línea",
+    "callToBook": "Llamar para reservar",
+    "callOrText": "Llame o envíe un mensaje para reservar",
+    "call": "Llamar",
+    "callNumber": "Llamar al {phone}",
+    "text": "Enviar mensaje",
+    "directions": "Cómo llegar",
+    "getDirections": "Obtener indicaciones",
+    "appleMaps": "Apple Maps",
+    "googleMaps": "Google Maps",
+    "buyGift": "Comprar un certificado de regalo",
+    "viewTreatment": "Descubrir {name}",
+    "seeFullMenu": "Ver el menú completo",
+    "meetPractitioners": "Conozca a nuestros profesionales",
+    "readOurStory": "Lea nuestra historia",
+    "askAvailability": "Llame para consultar disponibilidad",
+    "visitPage": "Planee su visita",
+    "faq": "Etiqueta y preguntas frecuentes"
+  },
+  "booking": {
+    "externalNote": "Abre nuestro sitio de reservas seguro, Booker by Mindbody, en una pestaña nueva.",
+    "englishOnly": "Por ahora, el sitio de reservas en línea solo está disponible en inglés. Siempre puede llamarnos o enviarnos un mensaje.",
+    "therapistRandom": "Las reservas en línea se asignan a un terapeuta disponible. Para pedir un terapeuta específico, envíenos un mensaje o añada una nota a su reserva.",
+    "noConfirmation": "Su cita la confirma el sistema de reservas por correo electrónico; este sitio web nunca muestra disponibilidad en tiempo real ni confirma citas.",
+    "modeOnline": "Reserva en línea",
+    "modeCall": "Llamar para reservar",
+    "modeCallOrText": "Llamar o enviar mensaje",
+    "modeAvailability": "Según disponibilidad, sin reserva previa",
+    "offline": "Está sin conexión. Para reservar necesita internet: llame al {phone} o inténtelo de nuevo cuando vuelva a estar en línea.",
+    "dontEmail": "Por favor, no reserve ni cancele por correo electrónico: use la reserva en línea o llámenos."
+  },
+  "trust": {
+    "family": "Negocio familiar desde 2008",
+    "certified": "Terapeutas certificados por CAMTC",
+    "fullHour": "60 minutos completos, nunca 50"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Masajes y acupuntura · Pasadena",
+      "titleA": "Un día hermoso",
+      "titleB": "empieza por usted.",
+      "lede": "Regálese un momento. Descubra masajes y acupuntura a su medida en el corazón de Pasadena."
+    },
+    "intro": {
+      "eyebrow": "Encuentre su momento de paz",
+      "title": "Deje atrás el ruido.",
+      "p1": "Colorado Boulevard sigue su ritmo afuera. Adentro, la luz es tenue, las sábanas están limpias y, durante una hora completa, nadie necesita nada de usted.",
+      "p2": "Somos un pequeño estudio familiar y desde 2008 mantenemos lo esencial: terapeutas hábiles, precios honestos y un tiempo que de verdad es suyo. Díganos dónde le duele y qué presión prefiere; nosotros nos encargamos del resto.",
+      "note": "Cada terapeuta es seleccionado y formado personalmente por nuestro propietario, George Shi, L.Ac."
+    },
+    "discovery": {
+      "eyebrow": "Tratamientos",
+      "title": "¿Qué necesita hoy?",
+      "lede": "Elija una sensación, no un servicio. Cada masaje se adapta al registrarse: presión, zonas de enfoque y mejoras.",
+      "from": "desde",
+      "cashShort": "efectivo",
+      "categories": {
+        "relaxation": {
+          "label": "Descanso y calma",
+          "description": "Masaje de cuerpo completo, sin prisas, para cuando simplemente necesita parar."
+        },
+        "therapeutic": {
+          "label": "Alivio enfocado",
+          "description": "Trabajo más firme y enfocado, o cuidado suave y con apoyo durante el embarazo."
+        },
+        "traditional": {
+          "label": "Técnicas tradicionales",
+          "description": "Shiatsu japonés y Tui Na chino, con las manos y los pulgares."
+        },
+        "acupuncture": {
+          "label": "Acupuntura",
+          "description": "Sesiones individuales con nuestros acupunturistas con licencia."
+        },
+        "couples": {
+          "label": "En pareja",
+          "description": "Uno al lado del otro en nuestra sala para parejas, cada uno con su terapeuta."
+        }
+      }
+    },
+    "menu": {
+      "eyebrow": "Precios transparentes",
+      "title": "Menú de tratamientos",
+      "lede": "Precios sencillos y publicados. La primera tarifa es en efectivo; la segunda aplica a tarjeta y otros métodos de pago.",
+      "sixty": "Sesenta minutos",
+      "thirty": "Treinta minutos",
+      "thirtyNote": "Se ofrecen cuando hay un terapeuta libre; no se pueden reservar con anticipación.",
+      "acupunctureTitle": "Acupuntura",
+      "enhancementsTitle": "Mejoras",
+      "longer": "Las sesiones más largas, de 90 minutos o dos horas, dependen de la disponibilidad. Pregunte al reservar.",
+      "verifyNote": "Precios publicados por el spa. El precio final se confirma al reservar."
+    },
+    "couples": {
+      "eyebrow": "Masaje en pareja",
+      "title": "Un poco de tiempo, juntos.",
+      "body": "Dos camillas, una al lado de la otra, en una sala privada con luz suave. Cada uno tiene su propio terapeuta y elige su presión, y luego salen juntos, un poco más ligeros.",
+      "caption": "Nuestra sala para parejas, tal como es hoy.",
+      "availability": "Ambos terapeutas deben estar libres a la vez, por lo que la disponibilidad puede ser limitada. Si no ve un horario en línea, llámenos o envíenos un mensaje."
+    },
+    "acupuncture": {
+      "eyebrow": "Acupuntura",
+      "title": "Atención basada en la medicina china.",
+      "body": "Nuestros acupunturistas empiezan por escuchar: su pulso, sus síntomas, cómo vive y cómo duerme. A partir de ahí, cada sesión se diseña solo para usted.",
+      "price": "$80 por sesión · unos 45–60 minutos · evaluación incluida",
+      "newClients": "Clientes nuevos: llame o envíe un mensaje al {phone} para reservar su primera visita.",
+      "disclaimer": "La acupuntura no sustituye la atención médica. Los resultados varían de una persona a otra; siga consultando con su médico."
+    },
+    "story": {
+      "eyebrow": "Nuestra historia",
+      "title": "Un estudio familiar desde 2008.",
+      "chapter1Year": "Los inicios",
+      "chapter1": "La vida de George Shi en la medicina china comenzó en sus primeros veinte años. En 1990 estudió en la Universidad de Pekín.",
+      "chapter2Year": "En Estados Unidos",
+      "chapter2": "Obtuvo una maestría en Fisiología Humana y completó su formación en acupuntura con honores.",
+      "chapter3Year": "2008",
+      "chapter3": "George y su familia abrieron A Beautiful Day Spa en East Colorado Boulevard con una idea: masajes excelentes a precios accesibles para todos.",
+      "chapter4Year": "Hoy",
+      "chapter4": "Con más de treinta años de práctica, George sigue formando personalmente a cada terapeuta. La decoración es sencilla. La hora es completa. De eso se trata.",
+      "quote": "Nuestro propósito es sencillo: servirle."
+    },
+    "gift": {
+      "eyebrow": "Certificados de regalo",
+      "title": "Regale un día hermoso.",
+      "body": "Elija un diseño, escriba una nota y envíelo por correo electrónico o imprímalo en casa. Los certificados se compran de forma segura a través de nuestro proveedor de reservas.",
+      "certTitle": "Certificado de regalo",
+      "certFor": "Para",
+      "certFrom": "Con cariño de",
+      "certNote": "Una hora completa de calma, el día que usted elija.",
+      "certSample": "Diseño de muestra"
+    },
+    "visit": {
+      "eyebrow": "Visítenos",
+      "title": "En East Colorado Boulevard.",
+      "hoursTitle": "Horario",
+      "everyDay": "Todos los días",
+      "closuresTitle": "Cierres por días festivos",
+      "closedOn": "Cerrado: {holiday}",
+      "parkingTitle": "Estacionamiento",
+      "parkingShort": "Dos espacios reservados detrás del spa, además del estacionamiento Academy Center en 45 N Catalina Ave; reembolsamos hasta $3.",
+      "contactTitle": "Llame o envíe un mensaje"
+    },
+    "final": {
+      "title": "Haga de hoy un día hermoso.",
+      "body": "Abierto todos los días. Reserve en línea en un minuto o llámenos y le encontramos un horario."
+    }
+  },
+  "price": {
+    "cash": "Efectivo",
+    "other": "Tarjeta y otros",
+    "minutes": "{count} min",
+    "minutesRange": "{min}–{max} min",
+    "flat": "Por sesión",
+    "durationLabel": "Duración",
+    "enhancementIncludes": "Incluye",
+    "add": "adicional"
+  },
+  "treatment": {
+    "breadcrumbRoot": "Masajes",
+    "whatToExpect": "Qué esperar",
+    "goodToKnow": "Bueno saber",
+    "pricing": "Precios",
+    "howToBook": "Cómo reservar",
+    "related": "También le puede gustar",
+    "categoryLabel": "Categoría"
+  },
+  "massagePage": {
+    "eyebrow": "Masajes",
+    "title": "Masajes a su medida.",
+    "lede": "Aquí cada masaje dura sesenta minutos reales, y cada uno se puede ajustar al registrarse: la presión que le gusta, las zonas que lo necesitan, los extras que desea.",
+    "metaTitle": "Masajes en Pasadena — Sueco, tejido profundo, Shiatsu y más",
+    "metaDescription": "Masajes accesibles y personalizables en Pasadena: Signature, sueco, tejido profundo, Shiatsu, Tui Na, reflexología podal, prenatal y en pareja. Desde $55 en efectivo por una hora completa.",
+    "customizeTitle": "Hágalo suyo",
+    "customize1": "Elija su presión: ligera, media o fuerte / tejido profundo (+$10).",
+    "customize2": "Indique las zonas donde desea que su terapeuta dedique más tiempo.",
+    "customize3": "Añada una mejora: piedras calientes, aceites con CBD o aromaterapia.",
+    "privacyTitle": "Su espacio",
+    "privacy": "Los masajes se realizan en una sala privada o en un espacio privado completamente separado con cortinas."
+  },
+  "acupuncturePage": {
+    "metaTitle": "Acupuntura en Pasadena — George Shi, L.Ac. y Benjamin Leventer, DAIM, L.Ac.",
+    "metaDescription": "Acupuntura individual en Pasadena con los acupunturistas con licencia George Shi y Benjamin Leventer. Sesiones de $80 de 45–60 minutos, evaluación incluida.",
+    "eyebrow": "Acupuntura y medicina tradicional china",
+    "title": "Primero escuchar. Luego tratar.",
+    "lede": "Cada sesión se diseña en torno a usted —su cuerpo, su historia, su día— con acupunturistas que han dedicado su vida a la medicina china.",
+    "practitionersTitle": "Sus acupunturistas",
+    "herbsTitle": "Hierbas personalizadas",
+    "herbs": "Cuando pueda ayudar, George puede preparar un régimen herbal personalizado para sus síntomas. Siempre es su decisión, y nada se prepara sin su aprobación.",
+    "insuranceTitle": "Seguro y “superbills”",
+    "cancelTitle": "Cancelaciones",
+    "cancel": "Cancele o reprograme la acupuntura con al menos 24 horas de anticipación.",
+    "responsible": "Una nota sobre el cuidado: la acupuntura complementa, y nunca reemplaza, la atención de su médico. Los resultados varían y nunca prometemos una cura."
+  },
+  "practitionersPage": {
+    "metaTitle": "Nuestros profesionales — George Shi, L.Ac. y Benjamin Leventer, DAIM, L.Ac.",
+    "metaDescription": "Conozca a los acupunturistas con licencia de A Beautiful Day Spa en Pasadena: el propietario JianMin (George) Shi, L.Ac., y Benjamin Leventer, DAIM, L.Ac.",
+    "eyebrow": "Nuestros profesionales",
+    "title": "Las personas detrás de su hora.",
+    "lede": "Un estudio familiar es tan bueno como las manos que lo forman. Estos son los acupunturistas que dirigen nuestra práctica y que forman a cada terapeuta de masaje del equipo.",
+    "education": "Formación",
+    "languages": "Idiomas",
+    "portraitPending": "Retrato próximamente",
+    "therapistsTitle": "Nuestros terapeutas de masaje",
+    "therapists": "Todos nuestros terapeutas de masaje están certificados por el California Massage Therapy Council (CAMTC), y cada uno es seleccionado y formado personalmente por George Shi."
+  },
+  "giftPage": {
+    "metaTitle": "Certificados de regalo — Masajes y acupuntura en Pasadena",
+    "metaDescription": "Envíe un certificado de regalo de A Beautiful Day Spa por correo electrónico o imprímalo en casa. Elija un diseño, añada un mensaje y regale una hora de calma.",
+    "eyebrow": "Certificados de regalo",
+    "title": "Un regalo de tiempo sin prisas.",
+    "lede": "Elija un diseño, escriba un mensaje personal y el monto. Envíelo por correo electrónico en la fecha que elija o imprímalo en casa.",
+    "stepsTitle": "Cómo funciona",
+    "step1": "Abra nuestra página segura de certificados de regalo.",
+    "step2": "Elija un diseño, el monto y su mensaje.",
+    "step3": "Envíelo por correo, al instante o en la fecha que elija, o imprímalo en casa.",
+    "providerNote": "Las compras las procesa Booker by Mindbody. Nunca vemos ni guardamos los datos de su tarjeta.",
+    "questions": "¿Preguntas sobre un certificado de regalo? Llame o envíe un mensaje al {phone}."
+  },
+  "faqPage": {
+    "metaTitle": "Etiqueta y preguntas frecuentes — Qué esperar en A Beautiful Day Spa",
+    "metaDescription": "Qué ponerse, propinas, ropa interior, reservar un terapeuta específico, cancelaciones, estacionamiento y acupuntura: respuestas claras.",
+    "eyebrow": "Etiqueta y preguntas frecuentes",
+    "title": "Buenas preguntas, respuestas sencillas.",
+    "lede": "Todo lo que podría preguntarse antes de su primera visita, y algunas cosas que también preguntan nuestros clientes habituales.",
+    "groups": {
+      "general": "Sobre nosotros",
+      "massage": "Su masaje",
+      "booking": "Reservas",
+      "acupuncture": "Acupuntura",
+      "visit": "Su visita"
+    },
+    "policyTitle": "Política de cancelación"
+  },
+  "contactPage": {
+    "metaTitle": "Contacto y cómo llegar — 965 E Colorado Blvd, Pasadena",
+    "metaDescription": "Encuentre A Beautiful Day Spa en 965 E Colorado Blvd, Pasadena, CA 91106. Abierto todos los días. Opciones de estacionamiento gratis. Llame o envíe un mensaje al (626) 578-9999.",
+    "eyebrow": "Contacto y cómo llegar",
+    "title": "Cómo llegar.",
+    "lede": "Estamos en East Colorado Boulevard, cerca de Lake Avenue, entre Mentor y Catalina.",
+    "parkingTitle": "Estacionamiento",
+    "parkingIntro": "El estacionamiento es gratis para nuestros clientes, con dos opciones. Los espacios reservados pueden llenarse en horas pico, así que planifique con tiempo.",
+    "parkingOption1": "Opción 1 · Estacionamiento Academy Center",
+    "parkingOption1Body": "45 N Catalina Ave. Si hay un encargado, pague $3 en efectivo y muéstrenos el boleto: le reembolsamos hasta $3.",
+    "parkingOption2": "Opción 2 · Estacionamiento reservado trasero",
+    "parkingOption2Body": "Dos espacios detrás del spa, con acceso por Market Alley desde Mentor Ave o Catalina Ave. Busque los letreros amarillos “Reserved for A Beautiful Day Spa”: son el primer y tercer espacio más cercanos a nuestra entrada trasera, junto al estacionamiento de la oficina de correos.",
+    "parkingStreet": "También hay estacionamiento gratuito en la calle en Mentor, Colorado y Catalina.",
+    "parkingMapAlt": "Mapa de estacionamiento: el spa está en Colorado Blvd entre Mentor Ave y Catalina Ave. Hay dos espacios reservados gratis detrás del spa por Market Alley; el estacionamiento Academy Center está en 45 N Catalina Ave.",
+    "mapTitle": "Mapa",
+    "mapLoad": "Mostrar mapa interactivo",
+    "mapNotice": "Al cargar el mapa se conecta con Google Maps.",
+    "mapFrameTitle": "Mapa de Google con A Beautiful Day Spa en 965 E Colorado Blvd, Pasadena",
+    "formTitle": "Envíenos un mensaje",
+    "formIntro": "Para preguntas sobre certificados de regalo, nuestros servicios o cualquier otra cosa. Respondemos por correo electrónico.",
+    "formMedical": "Por favor, no incluya datos médicos ni historial de salud en este formulario."
+  },
+  "bookPage": {
+    "metaTitle": "Reservar una cita — Masajes y acupuntura en Pasadena",
+    "metaDescription": "Reserve un masaje en línea con A Beautiful Day Spa o llame al (626) 578-9999 para Shiatsu, Tui Na y nuevos clientes de acupuntura.",
+    "eyebrow": "Reservar una cita",
+    "title": "Elija su horario.",
+    "lede": "La mayoría de los masajes se reservan en línea en un minuto. Algunos tratamientos se coordinan por teléfono para asignarle el profesional adecuado.",
+    "onlineTitle": "Reserva en línea",
+    "onlineBody": "Masaje Signature, sueco, reflexología podal, prenatal y en pareja: elija un horario en nuestro sitio de reservas seguro.",
+    "phoneTitle": "Llame o envíe un mensaje",
+    "phoneBody": "Shiatsu, Tui Na, nuevos clientes de acupuntura, sesiones más largas y solicitudes de un terapeuta específico.",
+    "walkInTitle": "Sesiones de treinta minutos",
+    "walkInBody": "Se ofrecen cuando hay un terapeuta libre y no se pueden reservar con anticipación. Llame para preguntar qué hay disponible ahora.",
+    "tableTitle": "Cómo se reserva cada tratamiento",
+    "beforeTitle": "Antes de venir",
+    "hoursNote": "Abrimos todos los días, de {open} a {close}."
+  },
+  "careersPage": {
+    "metaTitle": "Empleo — Únase a A Beautiful Day Spa en Pasadena",
+    "metaDescription": "Contratamos: recepcionista bilingüe (inglés/mandarín) a tiempo completo en A Beautiful Day Spa, Pasadena. Almuerzo pagado y capacitación.",
+    "eyebrow": "Empleo",
+    "title": "Trabaje con una familia que se preocupa.",
+    "lede": "Somos un equipo pequeño en East Colorado Boulevard que crece de forma constante y promueve desde dentro.",
+    "offerTitle": "Lo que ofrecemos",
+    "lookingTitle": "A quién buscamos",
+    "dutiesTitle": "Lo que hará",
+    "applyTitle": "Cómo postularse",
+    "apply": "Envíe su currículum a {email} con el asunto “{subject}”.",
+    "closed": "Por ahora no tenemos vacantes. Vuelva a consultar pronto."
+  },
+  "legal": {
+    "reviewNote": "Esta página describe cómo funciona este sitio web. Debe revisarla el asesor legal del negocio antes del lanzamiento.",
+    "updated": "Última actualización: {date}"
+  },
+  "privacyPage": {
+    "metaTitle": "Política de privacidad",
+    "metaDescription": "Cómo el sitio web de A Beautiful Day Spa trata su información: mensajes de contacto, reservas con Booker by Mindbody, mapas y analítica.",
+    "title": "Política de privacidad"
+  },
+  "termsPage": {
+    "metaTitle": "Términos y políticas de reserva",
+    "metaDescription": "Términos de reserva, cancelación, ausencias, certificados de regalo y uso del sitio web de A Beautiful Day Spa en Pasadena.",
+    "title": "Términos y políticas de reserva"
+  },
+  "form": {
+    "name": "Su nombre",
+    "email": "Correo electrónico",
+    "phone": "Teléfono (opcional)",
+    "topic": "¿Sobre qué es su mensaje?",
+    "topics": {
+      "general": "Pregunta general",
+      "gift-certificates": "Certificados de regalo",
+      "feedback": "Comentarios",
+      "careers": "Empleo"
+    },
+    "message": "Mensaje",
+    "messageHint": "Hasta 1.200 caracteres.",
+    "honeypot": "Deje este campo vacío",
+    "submit": "Enviar mensaje",
+    "sending": "Enviando…",
+    "required": "Obligatorio",
+    "success": "Gracias: su mensaje se envió. Le responderemos por correo electrónico.",
+    "errorGeneric": "Lo sentimos, no se pudo enviar su mensaje. Inténtelo de nuevo o llámenos al {phone}.",
+    "errorUnavailable": "Los mensajes en línea no están disponibles temporalmente. Llámenos o envíenos un mensaje al {phone}.",
+    "errorRateLimited": "Ha enviado varios mensajes en poco tiempo. Espere unos minutos o llámenos al {phone}.",
+    "errorOffline": "Parece que está sin conexión. Vuelva a conectarse e inténtelo de nuevo.",
+    "errorSummary": "Corrija los campos marcados.",
+    "errors": {
+      "nameRequired": "Escriba su nombre.",
+      "nameTooLong": "Acorte su nombre.",
+      "emailInvalid": "Escriba un correo electrónico válido.",
+      "phoneInvalid": "Escriba un número de teléfono válido.",
+      "topicRequired": "Elija un tema.",
+      "messageTooShort": "Escriba un poco más (al menos 10 caracteres).",
+      "messageTooLong": "Su mensaje debe tener menos de 1.200 caracteres.",
+      "spam": "Deje este campo vacío."
+    }
+  },
+  "footer": {
+    "tagline": "Masajes y acupuntura en el corazón de Pasadena, negocio familiar desde 2008.",
+    "visit": "Visítenos",
+    "hours": "Horario",
+    "explore": "Explorar",
+    "follow": "Síganos",
+    "facebook": "Facebook",
+    "rights": "© {year} A Beautiful Day Spa. Todos los derechos reservados.",
+    "motto": "Libérese del estrés y disfrute de un día hermoso."
+  },
+  "offline": {
+    "metaTitle": "Sin conexión",
+    "title": "El jardín descansa un momento.",
+    "body": "Ahora está sin conexión. Es posible que las páginas que visitó recientemente sigan disponibles. Para reservar una cita necesita conexión a internet.",
+    "call": "Siempre puede llamarnos al {phone}.",
+    "retry": "Intentar de nuevo"
+  },
+  "pwa": {
+    "installTitle": "Ténganos a mano",
+    "installBody": "Añada A Beautiful Day Spa a su pantalla de inicio para reservar y obtener indicaciones rápidamente.",
+    "install": "Instalar",
+    "dismiss": "Ahora no",
+    "updateAvailable": "Hay una nueva versión de este sitio.",
+    "reload": "Actualizar"
+  },
+  "notFound": {
+    "metaTitle": "Página no encontrada",
+    "title": "Este camino lleva a otra parte.",
+    "body": "La página que buscaba se movió o ya no existe. Aquí tiene algunas formas de volver al jardín.",
+    "home": "Volver al inicio"
+  },
+  "loading": "Cargando…"
+}
